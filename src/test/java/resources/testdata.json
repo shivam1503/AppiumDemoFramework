@@ -1,0 +1,10 @@
+{
+  "login": {
+    "username": "testuser",
+    "password": "password123"
+  },
+  "search": {
+    "query": "Appium"
+  }
+}
+

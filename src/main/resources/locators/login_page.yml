@@ -1,0 +1,11 @@
+usernameField:
+  android: "id=com.demo.mobile:id/username"
+  ios: "accessibilityId=username"
+
+passwordField:
+  android: "id=com.demo.mobile:id/password"
+  ios: "accessibilityId=password"
+
+loginButton:
+  android: "xpath=//android.widget.Button[@text='Login']"
+  ios: "xpath=//XCUIElementTypeButton[@name='Login']"
